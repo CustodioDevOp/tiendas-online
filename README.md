@@ -13,3 +13,10 @@ El usuario puede seleccionar entre diferentes nichos y acceder a plantillas list
 - **UI Moderna**: Tarjetas con hover effects y diseño atractivo
 
 ## 📁 Estructura del Proyecto
+mi-web-de-tiendas/
+├── index.html      # Página principal - Selección de tipo de tienda
+├── index.css       # Estilos de la página principal
+├── script.js       # JS para la página principal
+├── details.html    # Página de detalles de cada tienda
+├── details.css     # Estilos de la página de detalles
+└── details.js      # JS para la página de detalles
