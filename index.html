@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Raynel Custodio Dev: diseño y desarrollo web con una ruta clara desde la idea hasta el lanzamiento.">
+  <title>Raynel Custodio Dev | Web con intención</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Raynel Custodio Dev, inicio">
+        <span class="brand-mark">RC</span>
+        <span>RC <em>Dev</em></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span>
+        <span class="sr-only">Abrir menú</span>
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Navegación principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#estilos">Estilos</a>
+        <a href="#tiendas">Tiendas</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#contacto" class="nav-cta">Hablemos <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="inicio">
+      <section class="hero section-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> Disponible para nuevos proyectos</p>
+          <h1>Tu próxima web debe sentirse <span>inevitable.</span></h1>
+          <p class="hero-description">Diseño y desarrollo experiencias digitales claras, rápidas y con personalidad para que tu idea deje de ser solo una idea.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="https://wa.me/18292186641?text=Hola%20Raynel%2C%20quiero%20hablar%20sobre%20un%20proyecto%20web." target="_blank" rel="noreferrer">Iniciar conversación <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#servicios">Ver servicios <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Composición visual abstracta de interfaz web">
+          <div class="art-label">IDEA / BUILD / LAUNCH</div>
+          <div class="art-orbit orbit-one"></div>
+          <div class="art-orbit orbit-two"></div>
+          <div class="art-core"><span>RC</span><small>web studio</small></div>
+          <div class="art-note note-top">01 — claridad</div>
+          <div class="art-note note-bottom">02 — carácter</div>
+        </div>
+      </section>
+
+      <section id="servicios" class="services section-grid">
+        <div class="section-intro">
+          <p class="eyebrow">Lo que puedo construir</p>
+          <h2>Menos ruido.<br><i>Más dirección.</i></h2>
+        </div>
+        <div class="service-list">
+          <article class="service-item">
+            <span class="service-number">01</span>
+            <div><h3>Landing pages</h3><p>Una primera impresión que explica, convence y convierte sin pedir permiso.</p></div>
+            <span class="service-arrow" aria-hidden="true">↗</span>
+          </article>
+          <article class="service-item">
+            <span class="service-number">02</span>
+            <div><h3>Webs para marcas</h3><p>Un sistema visual coherente para que tu negocio se vea tan sólido como es.</p></div>
+            <span class="service-arrow" aria-hidden="true">↗</span>
+          </article>
+          <article class="service-item">
+            <span class="service-number">03</span>
+            <div><h3>Mejoras y soporte</h3><p>Optimización, nuevas secciones y ajustes que mantienen tu web viva.</p></div>
+            <span class="service-arrow" aria-hidden="true">↗</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="estilos" class="style-picker">
+        <div class="style-picker-heading">
+          <div>
+            <p class="eyebrow">Encuentra tu dirección visual</p>
+            <h2>¿Qué estilo se parece<br><i>más a tu idea?</i></h2>
+          </div>
+          <p class="style-picker-intro">Explora referencias, elige una vibra y cuéntame qué elementos quieres llevar a tu propia página.</p>
+        </div>
+        <div class="style-filters" role="group" aria-label="Filtrar estilos de diseño">
+          <button class="filter-button is-active" type="button" data-filter="todos">Todos</button>
+          <button class="filter-button" type="button" data-filter="editorial">Editorial</button>
+          <button class="filter-button" type="button" data-filter="minimalista">Minimalista</button>
+          <button class="filter-button" type="button" data-filter="atrevido">Atrevido</button>
+        </div>
+        <div class="style-results"><p class="style-count"><strong id="style-count">40</strong> referencias para explorar</p><div class="style-grid" id="style-grid"></div></div>
+        <div class="style-selection" aria-live="polite">
+          <span><small>Tu selección</small><strong id="selected-style">Editorial cálido</strong></span>
+          <a class="button button-primary" id="style-contact" href="https://wa.me/18292186641?text=Hola%20Raynel%2C%20me%20interesa%20un%20dise%C3%B1o%20Editorial%20c%C3%A1lido%20para%20mi%20p%C3%A1gina." target="_blank" rel="noreferrer">Hablar de este estilo <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section id="tiendas" class="store-picker">
+        <div class="store-picker-heading">
+          <div><p class="eyebrow">Diseños para vender online</p><h2>Elige el tipo de<br><i>tienda que imaginas.</i></h2></div>
+          <p class="style-picker-intro">Cada negocio necesita una experiencia distinta. Mira cómo puede organizarse tu catálogo, tu compra y la confianza de tus clientes.</p>
+        </div>
+        <div class="store-filters" role="group" aria-label="Filtrar tipos de tiendas">
+          <button class="filter-button is-active" type="button" data-store-filter="todos">Todas</button>
+          <button class="filter-button" type="button" data-store-filter="productos">Productos</button>
+          <button class="filter-button" type="button" data-store-filter="servicios">Servicios</button>
+          <button class="filter-button" type="button" data-store-filter="digital">Digital</button>
+        </div>
+        <p class="style-count"><strong id="store-count">20</strong> modelos de tienda para explorar</p>
+        <div class="store-grid" id="store-grid"></div>
+      </section>
+
+      <section id="proceso" class="process-band">
+        <div class="process-heading">
+          <p class="eyebrow">Una forma simple de avanzar</p>
+          <h2>Del primer mensaje<br><span>al primer clic.</span></h2>
+        </div>
+        <div class="process-steps">
+          <div class="step"><span>01</span><h3>Escuchamos</h3><p>Entendemos qué necesitas y qué quieres provocar.</p></div>
+          <div class="step"><span>02</span><h3>Diseñamos</h3><p>Ordenamos la idea en una experiencia que tiene sentido.</p></div>
+          <div class="step"><span>03</span><h3>Lanzamos</h3><p>Publicamos una web lista para moverse contigo.</p></div>
+        </div>
+      </section>
+
+      <section id="contacto" class="contact-section section-grid">
+        <div class="contact-copy">
+          <p class="eyebrow">Tu turno</p>
+          <h2>Cuéntame qué<br><i>estás imaginando.</i></h2>
+          <p>No hace falta tenerlo todo resuelto. Un mensaje con tu idea es suficiente para empezar.</p>
+        </div>
+        <div class="contact-panel">
+          <a class="contact-line" href="https://wa.me/18292186641" target="_blank" rel="noreferrer"><span class="contact-icon" aria-hidden="true">◉</span><span><small>WhatsApp</small><strong>+1 (829) 218-6641</strong></span><span class="contact-go" aria-hidden="true">↗</span></a>
+          <a class="contact-line" href="mailto:raynelcustodiodev@gmail.com"><span class="contact-icon" aria-hidden="true">@</span><span><small>Correo electrónico</small><strong>raynelcustodiodev@gmail.com</strong></span><span class="contact-go" aria-hidden="true">↗</span></a>
+          <p class="contact-note">Respondo personalmente. Hablemos sin formularios eternos.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© <span id="current-year"></span> Raynel Custodio Dev</span>
+      <span>Hecho para ideas con pulso.</span>
+      <a href="#inicio">Volver arriba ↑</a>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
