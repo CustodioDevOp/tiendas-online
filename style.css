@@ -153,6 +153,7 @@ h1 span, h2 i, .process-heading span { color: var(--coral); font-style: normal; 
 .contact-note { color: var(--muted); font-size: 11px; line-height: 1.5; margin: 21px 0 0; }
 .site-footer { align-items: center; border-top: 1px solid var(--line); color: var(--muted); display: flex; font-family: var(--mono); font-size: 10px; justify-content: space-between; letter-spacing: .04em; padding: 25px clamp(24px, 7vw, 108px); text-transform: uppercase; }
 .site-footer a { color: var(--ink); }
+.site-footer > span:last-child { display: flex; gap: 24px; }
 .sr-only { height: 1px; margin: -1px; overflow: hidden; position: absolute; width: 1px; clip: rect(0,0,0,0); }
 
 @media (max-width: 760px) {
@@ -185,4 +186,5 @@ h1 span, h2 i, .process-heading span { color: var(--coral); font-style: normal; 
   .process-steps { gap: 30px; grid-template-columns: 1fr; }
   .step h3 { margin-top: 22px; }
   .site-footer { align-items: flex-start; flex-direction: column; gap: 15px; }
+  .site-footer > span:last-child { flex-direction: column; gap: 15px; }
 }
